@@ -1,0 +1,5 @@
+event_id,name,category,lat,lon,date,description
+1,Rock Concert,Music,17.3850,78.4867,2026-07-10,Live band show
+2,Startup Meetup,Tech,17.4000,78.4800,2026-06-20,Networking event
+3,Food Festival,Food,17.3700,78.4700,2026-06-25,Local food fair
+4,Cricket Match,Sports,17.4100,78.4900,2026-07-05,Local tournament
